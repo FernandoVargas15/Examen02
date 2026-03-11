@@ -1,0 +1,2 @@
+{"gravedad": "Alta", "zona": "Libramiento Sur", "descripcion": "Incendio de edificio"}
+{"gravedad": "Media", "zona": "Libramiento Sur", "descripcion": "Accidente de carro"}
